@@ -1,0 +1,1 @@
+* the GraphQL schema should have tests
